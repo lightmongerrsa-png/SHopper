@@ -10,7 +10,7 @@ Export PDF saves the list to your phone's **Downloads** folder (on Android 10 an
 2. On the repository page choose **Add file → Upload files**, drag in everything from this folder (including the hidden `.github` folder), then click **Commit changes**.
    * On some computers hidden folders don't show. If yours doesn't, create the file `.github/workflows/build-apk.yml` with **Add file → Create new file** and paste in that file's contents.
 3. Open the **Actions** tab. The **Build APK** job starts on its own and takes about 3–5 minutes.
-4. When it shows a green tick, open the run and download **Shopper-APK** at the bottom. Unzip it to get `Shopper.apk`.
+4. When it shows a green tick, open the **Releases** section on the right of the repository page and download `Shopper.apk`.
 
 ## Get the APK: option B, Android Studio
 
